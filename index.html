@@ -4,13 +4,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f5f5f4">
+    <title>Accedi | Lumen</title>
     <link href="./src/globals.css" rel="stylesheet">
 </head>
 
-<body>
-    <h1 class="text-3xl font-bold">Hello World</h1>
-    <p>Questo è un esempio di documento HTML.</p>
+<body class="min-h-screen bg-base-200 text-base-content">
+    <main class="mx-auto grid min-h-screen max-w-7xl grid-cols-1 p-4 sm:p-6 lg:grid-cols-2">
+        <section
+            class="relative hidden min-h-[calc(100vh-3rem)] flex-col justify-between overflow-hidden rounded-box bg-neutral p-10 text-neutral-content sm:p-12 lg:flex"
+            aria-label="Benvenuta su Lumen">
+            <div class="pointer-events-none absolute -right-24 -top-24 size-96 rounded-full border border-neutral-content/10">
+            </div>
+            <div class="pointer-events-none absolute -right-8 -top-8 size-64 rounded-full border border-neutral-content/10">
+            </div>
+            <div class="relative flex items-center gap-3">
+                <span class="grid size-10 place-items-center rounded-selector bg-neutral-content text-neutral">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-5">
+                        <path d="M12 3v18M3 12h18M5.64 5.64l12.72 12.72m0-12.72L5.64 18.36"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                </span>
+                <span class="text-lg font-semibold tracking-[0.2em]">LUMEN</span>
+            </div>
+
+            <div class="relative max-w-lg py-16">
+                <p class="mb-5 text-sm font-medium uppercase tracking-[0.2em] text-neutral-content/60">Il tuo spazio,
+                    ogni giorno</p>
+                <h1 class="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
+                    Le tue idee meritano un posto speciale.
+                </h1>
+                <p class="mt-6 max-w-md text-base leading-7 text-neutral-content/70">
+                    Accedi per ritrovare i tuoi progetti e continuare da dove avevi lasciato.
+                </p>
+            </div>
+
+            <p class="relative text-sm text-neutral-content/50">Uno spazio tutto tuo, pronto ad accoglierti.</p>
+        </section>
+
+        <section class="flex items-center justify-center px-2 py-10 sm:px-8 lg:px-12" aria-labelledby="login-title">
+            <div class="card w-full max-w-md bg-base-100 shadow-xl">
+                <div class="card-body gap-7 p-6 sm:p-9">
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium uppercase tracking-[0.16em] text-base-content/50">Bentornata</p>
+                        <h2 id="login-title" class="text-3xl font-semibold tracking-tight">Accedi al tuo account</h2>
+                        <p class="text-base-content/65">Inserisci le tue credenziali per continuare.</p>
+                    </div>
+
+                    <form class="space-y-5">
+                        <fieldset class="fieldset">
+                            <legend class="fieldset-legend text-sm">Indirizzo email</legend>
+                            <input
+                                class="input w-full"
+                                type="email"
+                                name="email"
+                                placeholder="nome@esempio.it"
+                                autocomplete="email"
+                                aria-label="Indirizzo email"
+                                required>
+                        </fieldset>
+
+                        <fieldset class="fieldset">
+                            <legend class="fieldset-legend text-sm">Password</legend>
+                            <input
+                                class="input w-full"
+                                type="password"
+                                name="password"
+                                placeholder="Inserisci la password"
+                                autocomplete="current-password"
+                                aria-label="Password"
+                                required>
+                        </fieldset>
+
+                        <label class="flex cursor-pointer items-center gap-3 py-1 text-sm text-base-content/75">
+                            <input class="checkbox checkbox-sm" type="checkbox" name="remember">
+                            <span>Resta connessa</span>
+                        </label>
+
+                        <button class="btn btn-primary btn-block" type="submit">
+                            Accedi
+                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-4">
+                                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </form>
+
+                    <p class="text-center text-xs leading-5 text-base-content/50">
+                        Effettuando l'accesso, confermi di voler continuare nel tuo spazio personale.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 
 </html>
